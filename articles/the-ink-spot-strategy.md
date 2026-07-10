@@ -1,0 +1,40 @@
+---
+title: "The &#8220;Ink Spot&#8221; Strategy That Propels Wal-Mart And Counterinsurgency"
+date: "2014-04-10"
+url: "https://fs.blog/the-ink-spot-strategy/"
+categories: ["Mental Models"]
+tags: ["Mental Models"]
+aliases: ["The &#8220;Ink Spot&#8221; Strategy That Propels Wal-Mart And Counterinsurgency"]
+---
+
+I thought this was interesting. Here is Sam Walton, in his own words, detailing the Wal-Mart Strategy from the earliest days. What was novel at the time is now a somewhat common way for businesses to expand. It’s also used in the military as part of an “ink spot” strategy.
+
+But before we get to that, here is Sam Walton writing in [*Made in America*](https://www.amazon.com/gp/product/0553562835/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=farnamstreet-20&creative=9325&linkCode=as2&creativeASIN=0553562835&linkId=0b3431b993fbaea8810618a5a28c83c1):
+
+> Now that we were out of debt, we could really do something with our key strategy, which was simply to put good-sized discount stores into little one-horse towns which everybody else was ignoring. In those days, Kmart wasn’t going to towns below 50,000, and even Gibson’s wouldn’t go to towns much smaller than 10,000 or 12,000. We knew our formula was working even in towns smaller than 5,000 people, and there were plenty of those towns out there for us to expand into. When people want to simplify the Wal-Mart story, that’s usually how they sum up the secret of our success: “Oh, they went into small towns when nobody else would.” And a long time ago, when we were first being noticed, a lot of folks in the industry wrote us off as a bunch of country hicks who had stumbled onto this idea by a big accident.
+>
+> Maybe it was an accident, but that strategy wouldn’t have worked at all if we hadn’t come up with a method for implementing it. That method was to saturate a market area by spreading out, then filling in. In the early growth years of discounting, a lot of national companies with distribution systems already in place— Kmart, for example— were growing by sticking stores all over the country. Obviously, we couldn’t support anything like that.
+>
+> But while the big guys were leapfrogging from large city to large city, they became so spread out and so involved in real estate and zoning laws and city politics that they left huge pockets of business out there for us. Our growth strategy was born out of necessity, but at least we recognized it as a strategy pretty early on. We figured we had to build our stores so that our distribution centers, or warehouses, could take care of them, but also so those stores could be controlled. We wanted them within reach of our district managers, and of ourselves here in Bentonville, so we could get out there and look after them. Each store had to be within a day’s drive of a distribution center.
+>
+> We saturated northwest Arkansas. We saturated Oklahoma. We saturated Missouri. We went from Neosho to Joplin, to Monett and Aurora, to Nevada and Belton, to Harrisonville, and then on to Fort Scott and Olathe in Kansas —and so on. Sometimes we would jump over an area, like when we opened store number 23 in Ruston, Louisiana, and we didn’t have a thing in south Arkansas, which is between us and Ruston. So then we started back -filling south Arkansas. In those days we didn’t really plan for the future. We just felt like we could keep rolling these stores out this way, and they would keep working, in Tennessee, or Kansas, or Nebraska— wherever we decided to go. But we did try to think ahead some when it came to the cities. We never planned on actually going into the cities. What we did instead was build our stores in a ring around a city— pretty far out— and wait for the growth to come to us. That strategy worked practically everywhere. We started early with Tulsa, putting stores in Broken Arrow and Sand Springs. Around Kansas City, we built in Warrensburg, Belton, and Grandview on the Missouri side of town and in Bonner Springs and Leavenworth across the river in Kansas. We did the same thing in Dallas.
+>
+> This saturation strategy had all sorts of benefits beyond control and distribution. From the very beginning, we never believed in spending much money on advertising, and saturation helped us to save a fortune in that department. When you move like we did from town to town in these mostly rural areas, word of mouth gets your message out to customers pretty quickly without much advertising. When we had seventy-five stores in Arkansas, seventy-five in Missouri, eighty in Oklahoma, whatever, people knew who we were, and everybody except the merchants who weren’t discounting looked forward to our coming to their town. By doing it this way, we usually could get by with distributing just one advertising circular a month instead of running a whole lot of newspaper advertising. We’ve never been big advertisers, and, relative to our size today, we still aren’t. Just like today, we became our own competitors. In the Springfield, Missouri, area, for example, we had forty stores within 100 miles. When Kmart finally came in there with three stores, they had a rough time going up against our kind of strength.
+>
+> So for the most part, we just started repeating what worked, stamping out stores cookie-cutter style. The only decision we had to make was what size format to put in what market. We had five different store sizes—running from about 30,000 to 60,000 square feet— and we would hardly ever pass up any market because it was too small. I had traveled so much myself looking at competitors in the variety store business that I had a good feel for the kind of potential in these communities. Bud and I knew what we wanted in the way of locations. Like so many of the ideas that have made our company work from the beginning, we’re still more or less following this same strategy, although today we’ve moved into some cities outright. But I think our main real estate effort should be directed at getting out in front of expansion and letting the population build out to us.
+
+A lot of companies are now trying to do similar things.
+
+Interestingly, something similar came up in General Stanley McChrystal’s memoir [*My Share of the Task*](https://www.amazon.com/gp/product/159184682X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=farnamstreet-20&creative=9325&linkCode=as2&creativeASIN=159184682X&linkId=a387d260a12c9c65f26c32f52276bafc):
+
+> The strategy was neither new nor guaranteed to work. It was a version of the “ink spot” approach French General Lyautey made famous in Madagascar and Morocco and one often adopted in counterinsurgency campaigns of the nineteenth and twentieth centuries. The concept called for providing secure zones inside which the population could be protected, governed, and allowed to conduct economic activity free from insurgent pressure. The theory held that as people were free to live their lives, this would enhance the government’s legitimacy and strength. And as these domains of government control expanded— like inkblots seeping on a page— they would conjoin. The United States’ counterinsurgency doctrine, which outlined the steps of “clear, hold, and build,” was a manifestation of this approach. That summer, we added “sustain” as a fourth tenet. Success in counterinsurgency was less dependent upon the brilliance of the strategy— the concept is not that hard to understand— than it was on the execution. Counterinsurgency is easy to prescribe, difficult to perform.
+
+## Related
+- [[Tit For Tat]]
+- [[Reciprocity: Getting What You Give]]
+- [[A Wandering Mind: How Travel Can Change the Way You Think]]
+- [[5 Mental Models to Remove (Some of) the Confusion from Parenting]]
+- [[Predicting the Future with Bayes’ Theorem]]
+- [[Thought Experiment: How Einstein Solved Difficult Problems]]
+- [[The OODA Loop: How Fighter Pilots Make Fast and Accurate Decisions]]
+- [[Mental Models for Career Changes]]
